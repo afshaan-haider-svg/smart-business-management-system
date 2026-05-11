@@ -1,0 +1,319 @@
+business_automation_system
+│
+├── assets
+│   ├── css
+│   │   └── style.css
+│   │
+│   ├── js
+│   │   └── style.js
+│   │
+│   ├── images
+│   │
+│   └── vendor
+│       └── dompdf
+│
+├── config
+│   └── db.php
+│
+├── database
+│
+├── includes
+│   ├── header.php
+│   └── footer.php
+│
+├── modules
+│   │
+│   ├── customers
+│   │   ├── add_customer.php
+│   │   ├── view_customers.php
+│   │   ├── edit_customer.php
+│   │   └── delete_customer.php
+│   │
+│   ├── products
+│   │   ├── add_product.php
+│   │   ├── view_products.php
+│   │   ├── edit_product.php
+│   │   ├── delete_product.php
+│   │   ├── add_category.php
+│   │   └── view_categories.php
+│   │
+│   ├── invoices
+│   │   ├── create_invoice.php
+│   │   ├── view_invoices.php
+│   │   ├── invoice_print.php
+│   │   └── invoice_pdf.php
+│   │
+│   └── expenses
+│       ├── add_expense.php
+│       └── view_expenses.php
+│
+├── uploads
+│
+├── dashboard.php
+├── login.php
+├── logout.php
+└── index.php
+
+
+
+
+Folder Structure Explanation
+assets/
+
+Contains all frontend files.
+
+css/
+
+Stores project styling files.
+
+style.css → Complete UI design, dashboard styling, tables, buttons, invoice styling.
+js/
+
+Stores JavaScript files.
+
+style.js → Interactive frontend functionality.
+images/
+
+Stores logos, icons, screenshots, and uploaded images.
+
+vendor/dompdf/
+
+Third-party library folder.
+
+Used for PDF invoice generation and export functionality.
+config/
+
+Contains configuration files.
+
+db.php
+
+Main database connection file using MySQLi.
+
+Used across the whole project.
+
+database/
+
+Stores SQL database files and backups.
+
+Can contain:
+
+database.sql
+tables
+exported backups
+includes/
+
+Reusable common layout files.
+
+header.php
+
+Contains:
+
+sidebar
+navigation menu
+top layout
+reusable UI header
+footer.php
+
+Contains:
+
+footer section
+closing HTML
+scripts
+modules/
+
+Main business logic folder.
+
+Each module handles a separate system feature.
+
+customers/
+
+Customer management system.
+
+Features:
+Add customers
+View customers
+Edit customer data
+Delete customers
+products/
+
+Inventory & product management.
+
+Features:
+Add products
+Product listing
+Edit/Delete products
+Product categories
+Stock management
+Low stock alerts
+invoices/
+
+Invoice management system.
+
+Features:
+Create invoices
+View invoices
+Print invoices
+Download PDF invoices
+WhatsApp invoice sharing
+expenses/
+
+Expense tracking system.
+
+Features:
+Add expenses
+View expense reports
+Track business spending
+Profit/Loss calculations
+uploads/
+
+Stores uploaded files such as:
+
+invoices
+documents
+images
+future attachments
+dashboard.php
+
+Main admin dashboard.
+
+Features:
+Total customers
+Total products
+Total invoices
+Total sales
+Expenses
+Net profit
+Analytics charts
+Low stock alerts
+login.php
+
+Secure admin login system.
+
+Handles:
+
+authentication
+sessions
+access control
+logout.php
+
+Ends user session securely.
+
+index.php
+
+Project entry point.
+
+Redirects users to:
+
+login page
+dashboard
+
+depending on session status.
+
+Technologies Used
+PHP
+MySQL
+HTML5
+CSS3
+JavaScript
+Chart.js
+DOMPDF
+Bootstrap
+Core Features
+
+✅ Authentication System
+✅ Customer Management
+✅ Inventory Management
+✅ Invoice System
+✅ PDF Export
+✅ WhatsApp Invoice Sharing
+✅ Expense Tracking
+✅ Profit & Loss Dashboard
+✅ Analytics Charts
+✅ Responsive UI
+✅ Real-world Business Workflow
+
+
+
+
+# Business Automation System
+
+Business Automation System is a complete web-based business management application developed using PHP and MySQL. This project is designed to help businesses manage their daily operations from one centralized dashboard.
+
+The system provides modules for customer management, product and inventory management, invoice generation, expense tracking, profit/loss calculation, and sales analytics.
+
+## Project Purpose
+
+The main purpose of this project is to automate common business tasks such as managing customers, tracking products, creating invoices, monitoring expenses, and viewing business performance through reports and charts.
+
+This system can be used by small businesses, shops, distributors, service providers, and inventory-based companies.
+
+## Key Features
+
+- Secure admin login system
+- Dashboard with real-time business statistics
+- Customer add, view, edit, and delete functionality
+- Product and category management
+- Inventory stock tracking
+- Low stock alert
+- Invoice creation system
+- Invoice print feature
+- WhatsApp invoice sharing
+- Expense management
+- Total sales calculation
+- Total expenses calculation
+- Net profit/loss calculation
+- Monthly sales chart
+- Search and filter functionality
+- Clean and professional UI
+
+## How It Works
+
+The admin first logs into the system using secure credentials. After login, the dashboard shows important business information such as total customers, total products, total invoices, total sales, total expenses, net profit, and low stock items.
+
+The customer module allows the admin to manage customer records. The product module manages categories, product details, purchase price, sale price, and stock quantity.
+
+The invoice module allows the admin to create invoices by selecting a customer and product. The system automatically calculates totals, paid amount, remaining balance, and reduces stock after invoice creation.
+
+The expense module records business expenses such as rent, salary, electricity, fuel, maintenance, and other costs. These expenses are used to calculate net profit on the dashboard.
+
+## Modules Overview
+
+### Customer Management
+This module is used to add, update, delete, and search customer records.
+
+### Product & Inventory Management
+This module handles product categories, product pricing, stock quantity, and low stock alerts.
+
+### Invoice Management
+This module creates invoices, displays invoice history, supports invoice printing, and allows sharing invoice details through WhatsApp.
+
+### Expense Management
+This module tracks business expenses and helps in calculating profit or loss.
+
+### Dashboard Analytics
+The dashboard provides a quick overview of business performance using cards and charts.
+
+## Technologies Used
+
+- PHP
+- MySQL
+- HTML5
+- CSS3
+- JavaScript
+- Chart.js
+- DOMPDF
+- XAMPP
+
+## Project Benefits
+
+- Reduces manual business work
+- Improves data management
+- Helps track sales and expenses
+- Provides quick profit/loss overview
+- Makes invoice generation faster
+- Helps monitor inventory and low stock
+- Useful for small and medium businesses
+
+## Conclusion
+
+This project demonstrates a real-world business workflow automation system. It is suitable for portfolio, academic submission, GitHub showcase, and freelance project demonstration.
